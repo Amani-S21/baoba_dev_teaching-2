@@ -1,6 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?family=Agrave+Pro:wght@100..700&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+
 body {
-    background-color:blanchedalmond;
-    font-size: 50px;
+   background-color: blanchedalmond;
+   font-size: 40px;
+   font-family: Arial, Helvetica, sans-serif;
 }
 
 /* h1 {
@@ -47,7 +51,7 @@ h2 {
 p {
     color: blue
 } */
- /* h1, h2, p {
+/* h1, h2, p {
     color:blue
  }
 
@@ -63,9 +67,9 @@ p {
     background-color: lightblue;
  } */
 
- /* h1 {
+/* h1 {
     /* color: blue; */
-    /* color: #ff0000;
+/* color: #ff0000;
     color: #000000;
     color: #ffffff;
     color: #0000ff;
@@ -77,24 +81,24 @@ p {
     background-color: rgba(255,0,0,0.5);
  } */
 
- element {
-    background-image: url("image.jpg");
- }
+element {
+   background-image: url("image.jpg");
+}
 
- body{
-    /* background-image: url("./../images/logo\ facebook.png");
+body {
+   /* background-image: url("./../images/logo\ facebook.png");
     background-repeat: no-repeat;
     /* background-repeat: repeat-x;
     background-repeat: repeat-y; */
-    /* background-size: auto;
+   /* background-size: auto;
     background-size: cover;
     background-size: contain;
     background-position: bottom; */
 
-    background: blue url("./../images/logo\ facebook.png") no-repeat center/cover;
- }
+   background: blue url("./../images/logo\ facebook.png") no-repeat center/cover;
+}
 
- /* p {
+/* p {
     /* background: linear-gradient(to right, red, blue);
     background: radial-gradient(red, yellow);
     font-size: 80px;
@@ -108,17 +112,17 @@ p {
     height: 100vh;
  } */
 
- /* .enfant {
+/* .enfant {
     width: 50%;
     background-color: bisque;
     /* font-size: 2em;
  } */
 
- /* html {
+/* html {
     font-size: 100px;
  } */
 
- /* section {
+/* section {
     height: 100vh;
  }
 
@@ -131,29 +135,29 @@ p {
     font-family: nom_de_la_police;
  } */
 
- body {
-    font-family: Arial, Helvetica, sans-serif;
-    font-weight: 800;
-    /* font-style: italic; */
-    /* text-align: center; */
-    /* text-decoration: underline;
-    text-decoration: line-through; */
- }
+/* body {
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: 800;
+   /* font-style: italic; */
+   /* text-align: center; */
+   /* text-decoration: underline;
+    text-decoration: line-through; 
+} */
 
- a {
-    text-decoration: none;
-    /* text-transform: uppercase; */
-    text-transform: lowercase;
-    text-transform: capitalize;
- }
+/* a {
+   text-decoration: none;
+   /* text-transform: uppercase;
+   text-transform: lowercase;
+   text-transform: capitalize;
+}
 
- p {
-    line-height: 1.3;
-    letter-spacing: 8px;
-    word-spacing: 10px;
- }
+p {
+   line-height: 1.3;
+   letter-spacing: 8px;
+   word-spacing: 10px;
+} */
 
- /* text-shadow : deplacement-horizontal deplecement-vertical flou couleur;
+/* text-shadow : deplacement-horizontal deplecement-vertical flou couleur;
 
  h1{
     text-shadow: 8px 4px 5px blue;
@@ -194,23 +198,23 @@ p {
 
  div {
    /* padding: 20px 40px; */
-   /* padding: 10px 20px 30px; */
-   /* padding: 10px 20px 30px 40px; */
-   /* padding-top: 10px;
+/* padding: 10px 20px 30px; */
+/* padding: 10px 20px 30px 40px; */
+/* padding-top: 10px;
    padding-right: 20px;
    padding-bottom: 30px;
    padding-left: 40px; */
 
-   /* margin : 20px; */
-   /* margin: 20px 40px; */
-   /* margin: 10px 20px 30px;
+/* margin : 20px; */
+/* margin: 20px 40px; */
+/* margin: 10px 20px 30px;
    margin: 10px 20px 30px 40px;
    margin-top: 10px;
    margin-right: 20px;
    margin-bottom: 30px;
    margin-left: 4opx; */
 
-   /* margin: auto;
+/* margin: auto;
  }
 /* 
  largeur totale = width + padding + border
@@ -233,7 +237,7 @@ p {
    width: 50%;
    height: 800px;
    height: 50vh; */
-   /* min-width: 300px;
+/* min-width: 300px;
    max-width: 1200px;
    width: 90%;
    max-width: 1200px;
@@ -249,54 +253,57 @@ p {
  } */
 
 
- /* ul {
+/* ul {
    list-style-type: circle;
    list-style-position: inside;
    /* list-style-image: url("./../afrix.png"); 
    list-style: square inside;
  } */
 
- .menu {
+/* .menu {
    list-style: none;
    padding: 0;
- }
+}
 
- .menu li {
+.menu li {
    display: inline-block;
    margin-right: 20px;
- }
+}
 
- ol {
+ol {
    list-style-type: lower-roman;
- }
+}
 
- table, th, td {
+table,
+th,
+td {
    border: 1px solid black
- }
+}
 
- table {
+table {
    border-collapse: collapse;
- }
+}
 
- th, td {
+th,
+td {
    padding: 10px;
    text-align: left;
- }
+}
 
- th {
+th {
    background-color: #333;
    color: white;
- }
+}
 
- tr:hover {
+tr:hover {
    background-color: #f2f2f2;
- }
+}
 
- .table-container{
+.table-container {
    overflow: auto;
- }
+} */
 
- /* div {
+/* div {
    /* display: block;
    display: inline;
    display: inline-block;
@@ -310,8 +317,8 @@ p {
    width: 200px;
    height: 100px;
    margin: 10px; */
-   /* display: none; */
-   /* position: relative;
+/* display: none; */
+/* position: relative;
    left: 100px;
 
    position: absolute;
@@ -327,7 +334,7 @@ a {
    position: static;
 } */
 
-.parent {
+/* .parent {
    position: relative;
    width: 400px;
    height: 300px;
@@ -338,15 +345,15 @@ a {
    position: absolute;
    top: 20px;
    right: 20px;
-}
+} */
 
 button {
    position: fixed;
-   bottom : 20px;
+   bottom: 20px;
    right: 20px;
 }
 
-header {
+/* header {
    position: sticky;
    top: 0;
 }
@@ -359,8 +366,8 @@ header {
 .box2 {
    position: relative;
    z-index: 2;
-}
-
+} */
+/* 
 .container {
    /* display: flex;
    /* flex-direction: row;
@@ -378,8 +385,63 @@ header {
    justify-content: center;
    align-items: center;
 
-   flex-wrap: wrap; */
+   flex-wrap: wrap;
 
    display: flex;
    gap: 40px;
+} */
+/* 
+body {
+   font-family: "Agrave Pro", cursive;
+   font-optical-sizing: auto;
+   font-weight: weight;
+   font-style: normal;
+} */
+
+body {
+   font-family: "Agrave Pro", cursive;
+   font-optical-sizing: auto;
+   font-weight: weight;
+   font-style: normal;
+}
+
+/* .container {
+   display: flex;
+   flex-wrap: wrap;
+    align-content: flex-start;
+
+}
+
+/* .box1{
+   order: 3;
+}
+
+.box2 {
+   order: 1;
+}
+
+.box3 {
+   order: 2;
+}
+
+.box {
+   flex-grow: 3;
+   flex-shrink: 0;
+   /* background-color: blueviolet; */
+   /* flex-basis: 200px;
+} */
+
+.cadrs{
+   display: flex;
+   flex-wrap: wrap;
+   gap: 20px;
+}
+
+.card{
+   /* flex-grow: 1;
+   flex-shrink: 1; */
+   flex: 1;
+   min-width: 200px;
+   padding: 20px;
+   border: 1px solid black;
 }

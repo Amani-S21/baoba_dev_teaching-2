@@ -1,0 +1,19 @@
+Créez une page HTML contenant :
+
+Un <header> avec le nom de votre site.
+
+Un <nav> avec trois liens : Accueil, Services et Contact.
+
+Un <main> contenant :
+
+une <section> présentant votre entreprise ;
+
+un <article> décrivant une actualité ;
+
+un <aside> avec des liens utiles.
+
+Un <figure> contenant une image et une <figcaption>.
+
+Un bloc <details> avec un <summary> intitulé « En savoir plus ».
+
+Un <footer> avec vos coordonnées dans une balise <address> et la date dans une balise <time>.
