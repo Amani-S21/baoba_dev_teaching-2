@@ -1,0 +1,13 @@
+Créez une liste :
+<ul class="menu">
+    <li>Accueil</li>
+    <li>Services</li>
+    <li>Produits</li>
+    <li>Contact</li>
+</ul>
+et puis tu :
+Changez la couleur du premier élément
+Changez la couleur du dernier
+Donnez une couleur différente aux éléments pairs
+Ajoutez un effet :hover
+Supprimez les puces
