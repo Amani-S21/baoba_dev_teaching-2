@@ -1,0 +1,150 @@
+/* .container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    background-color: aquamarine;
+}
+
+div {
+    font-size: 50px;
+}
+
+h1 {
+    font-size: 4em;
+}
+
+.box {
+    width: 1200px;
+}
+
+.box{
+    width: 90%;
+    max-width: 1200px;
+}
+
+img{
+    width: 15000px;
+}
+
+img{
+    max-width: 100%;
+    height: auto;
+} */
+
+/* .container {
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+    font-size: 50px;
+} */
+
+/* img{
+    max-width: 100%;
+    height: auto;
+}
+
+@media (max-width: 400px){
+    body{
+        background-color: lightgreen;
+    }
+}
+
+/* desktop
+.container {
+    width: 1000px;
+}
+
+/* adapter pour les petites ecrans
+@media (max-width: 700px){
+    .container{
+        width: 90%;
+    }
+}
+
+/* mobile first
+.container{
+    width: 90%;
+} */
+
+/* adaptation pour les grans ecrans */
+/* @media(min-width: 760px){
+    .container{
+        width: 80%;
+    }
+} */
+/* 
+@media (condition){
+    regles CSS
+} */
+
+/* h1{
+    font-size: 60px;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+}
+
+@media (max-width: 600px){
+    nav{
+        flex-direction: column;
+    }
+}
+
+@media (max-width:700px){
+    h1{
+        font-size: 35px;
+    }
+
+    p{
+        font-family: 'Courier New', Courier, monospace;
+    }
+
+    .container{
+        width: 90%;
+    }
+}
+
+@media (max-width:480px){
+    h1{
+        font-size: 20px;
+    }
+}
+
+@media (min-width:600px) and (max-width:900px){
+    body {
+        background-color: blue;
+    }
+} */
+
+
+* {
+    box-sizing: border-box;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    flex: 1;
+    padding: 30px;
+    background-color: #eee;
+}
+
+@media (max-width: 700px) {
+
+    .container {
+        flex-direction: column;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+}

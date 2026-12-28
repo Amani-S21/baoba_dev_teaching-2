@@ -1,0 +1,11 @@
+Responsive Web Design : est une methode de conception qui permet a un sit web de 
+s'adapter automatquement a la taille et aux caracteristiques de l'ecran
+
+pourquoi le Responsive web Design
+
+taille fixe : pxl
+Les tailles flexibles
+%
+max-width permet de definir un elargeur maximale
+
+une media query permet de'appliquer des regles CSS selon certaines caracteristiques de l'ecran

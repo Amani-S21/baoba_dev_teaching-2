@@ -1,0 +1,18 @@
+Créer une page contenant :
+- un header
+- un menu
+- un titre
+- trois cartes
+- un footer
+
+Contraintes
+
+Ordinateur :
+- menu horizontal
+- cartes sur une ligne
+
+Téléphone :
+- menu vertical
+- cartes en colonne
+- titre plus petit
+- espacements réduits
