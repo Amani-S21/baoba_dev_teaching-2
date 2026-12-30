@@ -23,6 +23,12 @@ combien de breakpoints faut-il, pour un petit projet 2 a 4 breakpoints peuvent r
 
 exercice
 creer une eion e 6 crt e ervice
-ur mobie : ca doit afficher ces cartes sous une seule ligne
-sur tab;lette ca doit afficher ces cartes sous 2 ligne
-ur ordinateur ca doit afficher ces cartes sous 3 ligne
+ur mobie : ca doit afficher ces cartes sous une seule colonne
+sur tab;lette ca doit afficher ces cartes sous 2 colonnes
+ur ordinateur ca doit afficher ces cartes sous 3 colonne
+
+Mobile first : signiie concevoir d'abor l'interface pour les petits ecrans puis l'adapter progressivement aux ecrans plus grans
+
+regle fondamentales
+avec mobie first, les styles de base sont destines au mobile ensuite les medias queries avec min-width 
+servent a adapter les ecrans plus grands

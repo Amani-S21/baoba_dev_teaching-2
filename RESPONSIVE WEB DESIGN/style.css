@@ -150,7 +150,7 @@ nav{
 } */
 
 /* mauvaise approche  */
-@media (max-width: 340px){}
+/* @media (max-width: 340px){}
 
 @media (max-width: 380px){}
 
@@ -163,21 +163,21 @@ nav{
 @media (max-width: 520px){}
 
 
-/* bonne approche avec 4 breakpoints */
+/* bonne approche avec 4 breakpoints
 @media (min-with: 576px){
-    /* petit ecran */
+    /* petit ecran
 }
 
 @media (min-with: 760px){
-    /* tablette */
+    /* tablette 
 }
 
 @media (min-with: 992px){
-    /* ordinateur */
+    /* ordinateur
 }
 
 @media (min-with: 1200px){
-    /* grand ecran */
+    /* grand ecran
 }
 
 * {
@@ -198,7 +198,7 @@ nav{
     background: #eeeeee;
 }
 
-/* tablette */
+/* tablette 
 @media (min-width: 768px){
     .container {
         width: 90%;
@@ -206,16 +206,87 @@ nav{
     }
 }
 
-/* ordinateur */
+/* ordinateur 
 @media (min-width: 992px){
     .container{
         grid-template-columns: repeat(3, 1fr);
     }
 }
 
-/* grand ecran */
+/* grand ecran
 @media (min-width: 1200px){
     .container {
         max-width: 1200px;
     }
+} */
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.services {
+    width: 95%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 40px 15px;
+}
+
+.services h1 {
+    font-size: 30px;
+    text-align: center;
+}
+
+.services-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.service {
+    padding: 25px;
+    background-color: #eeeeee;
+    border-radius: 10px;
+}
+
+/* TABLETTE */
+
+@media (min-width: 768px) {
+
+    .services {
+        width: 90%;
+        padding: 60px 30px;
+    }
+
+    .services h1 {
+        font-size: 40px;
+    }
+
+    .services-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* DESKTOP */
+
+@media (min-width: 992px) {
+
+    .services {
+        width: 85%;
+    }
+
+    .services h1 {
+        font-size: 50px;
+    }
+
+    .services-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
 }
