@@ -9,3 +9,20 @@ Les tailles flexibles
 max-width permet de definir un elargeur maximale
 
 une media query permet de'appliquer des regles CSS selon certaines caracteristiques de l'ecran
+
+brekpoint est une largeur d'ecran a partir de laquelle on decie de modifier la presentation du site
+on peu donc retenir qu'un brekpoint est un point ou la mise en page change pour mieux s'aapter a l'ecran
+
+un breakpoint de @media (min-width: 768px) ne signiie pas que c'est une tablette donc cela signiie si la
+largeur disponible est d'au moins 768px
+
+les breakpoints ne servent pas uniquement a la largeur ils peuvent servir a modifier la taille du texte, la disposition
+, les espacements, la navigation
+
+combien de breakpoints faut-il, pour un petit projet 2 a 4 breakpoints peuvent rgement sufire
+
+exercice
+creer une eion e 6 crt e ervice
+ur mobie : ca doit afficher ces cartes sous une seule ligne
+sur tab;lette ca doit afficher ces cartes sous 2 ligne
+ur ordinateur ca doit afficher ces cartes sous 3 ligne
